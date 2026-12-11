@@ -1,6 +1,7 @@
 // ==================== API SERVICE ====================
 
-export const API_BASE_URL = 'https://cvs-multiservices-backend-production.up.railway.app/api';
+// export const API_BASE_URL = 'https://cvs-multiservices-backend-production.up.railway.app/api';
+export const API_BASE_URL: string = 'https://cvs-multiservices-backend.onrender.com/api';
 
 // ==================== TYPES ====================
 
